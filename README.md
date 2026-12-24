@@ -146,10 +146,16 @@ flutter pub get
   <string>Used so children can record and listen back to their Urdu pronunciation.</string>
   ```
 
-### 4. Run the Flutter App
+### 4. Run or Build the Android APK
+Run directly on a connected phone or emulator:
 ```bash
 flutter run
 ```
+Or build an installable `.apk` locally (`flutter_app/build/app/outputs/flutter-apk/app-release.apk`):
+```bash
+flutter build apk --release
+```
+Alternatively, once pushed to GitHub, the included `.github/workflows/build-apk.yml` workflow automatically compiles `app-release.apk` in the **Actions** tab (`alifgarden-release-apk`) so you can download it directly onto your phone.
 
 ---
 
