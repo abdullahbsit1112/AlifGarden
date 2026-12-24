@@ -728,14 +728,14 @@ class _TracingCanvasPainter extends CustomPainter {
     // Stroke guide paths & start badges
     if (showGuide) {
       final guidePaint = Paint()
-        ..color = const Color(0xFF047857).withValues(alpha: 0.45)
+        ..color = const Color.fromRGBO(4, 120, 87, 0.45)
         ..strokeWidth = 3.0
         ..style = PaintingStyle.stroke
         ..strokeCap = StrokeCap.round
         ..strokeJoin = StrokeJoin.round;
 
       final dotPaint = Paint()
-        ..color = const Color(0xFF047857).withValues(alpha: 0.25)
+        ..color = const Color.fromRGBO(4, 120, 87, 0.25)
         ..style = PaintingStyle.fill;
 
       for (var i = 0; i < guides.length; i++) {
@@ -795,7 +795,7 @@ class _TracingCanvasPainter extends CustomPainter {
       canvas.drawCircle(
         pos,
         15,
-        Paint()..color = const Color(0xFFF59E0B).withValues(alpha: 0.35),
+        Paint()..color = const Color.fromRGBO(245, 158, 11, 0.35),
       );
       canvas.drawCircle(
         pos,
