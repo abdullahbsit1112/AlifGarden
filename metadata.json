@@ -1,0 +1,6 @@
+{
+  "name": "AlifBay — Urdu Reading & Writing for Kids",
+  "description": "Interactive Urdu learning companion for children growing up abroad with Nastaliq letter tracing, stroke checking, audio lessons, voice recording, reading games, bilingual stories, and a parent progress dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

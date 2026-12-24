@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-urdu: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-urdu {
+  font-family: var(--font-urdu);
+  direction: rtl;
+  line-height: 2.25;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+.font-urdu-tight {
+  font-family: var(--font-urdu);
+  direction: rtl;
+  line-height: 1.85;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth touch drawing without scroll interference */
+.canvas-touch-surface {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Custom subtle horizontal scrollbar for alphabet ribbon */
+.ribbon-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.ribbon-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.ribbon-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
