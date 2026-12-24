@@ -1,10 +1,20 @@
-# AlifBay — Urdu Learning App (Flutter + Firebase)
+# AlifGarden (AlifBay) — Flutter + Firebase Mobile App
 
-An interactive Urdu reading and writing app designed for children growing up abroad, featuring **Noto Nastaliq Urdu** typography, touch stroke tracing with geometric verification, Urdu text-to-speech audio lessons, microphone voice recording, reading games, bilingual read-along stories, daily streaks, and a parent dashboard synced with Firebase.
+An interactive Urdu reading and writing app designed for children growing up abroad, featuring **Noto Nastaliq Urdu** typography, touch stroke tracing with geometric verification, Urdu text-to-speech (`flutter_tts`), microphone voice recording (`record` + `audioplayers`), reading games, bilingual read-along stories, daily streaks, and a parent dashboard synced with Firebase.
+
+## Screen Previews
+
+| Letter Tracing & Audio Studio | Reading & Word Games |
+| :---: | :---: |
+| ![Letter Tracing Studio](docs/screenshots/01-trace-studio.jpg) | ![Reading Games](docs/screenshots/02-reading-games.jpg) |
+
+| Bilingual Read-Along Stories | Parent Dashboard & Daily Streaks |
+| :---: | :---: |
+| ![Read-Along Stories](docs/screenshots/03-read-along-stories.jpg) | ![Parent Dashboard](docs/screenshots/04-parent-dashboard.jpg) |
 
 ## Project Structure
 
-- `lib/main.dart` — App entry point, Firebase initialization, theme (`Noto Nastaliq Urdu` + `Plus Jakarta Sans`), and 4-tab navigation.
+- `lib/main.dart` — App entry point, Firebase initialization, Google Fonts theme (`Noto Nastaliq Urdu` + `Plus Jakarta Sans`), and 4-tab navigation.
 - `lib/models/urdu_models.dart` — Data models for letters, stroke guides, stories, child profiles, streaks, and voice recordings.
 - `lib/data/urdu_curriculum.dart` — Full 36-letter Urdu alphabet with stroke paths, joining shapes, vocabulary bank, and bilingual stories.
 - `lib/services/stroke_evaluator.dart` — Touch stroke analyzer checking path coverage, corridor precision, nuqta (dot) placement, and right-to-left direction.
